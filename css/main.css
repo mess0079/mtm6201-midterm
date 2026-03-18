@@ -1,0 +1,341 @@
+/*RESET-This removes default browser spacing*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+/*BODY-Set main font and background color */
+
+body{
+font-family:'Karla', sans-serif;
+background:#f3f0e9; /* light beige background */
+color:#000;
+line-height:1.6;
+}
+
+
+/* WRAPPER-Keeps content centered on page */
+
+.wrapper{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+
+/*TYPOGRAPHY-Set heading fonts and sizes */
+
+h1,h2,h3{
+font-family:'Lato', sans-serif;
+}
+
+h1{font-size:2.027rem;}
+h2{font-size:1.802rem;}
+h3{font-size:1.424rem;}
+
+.subtitle{
+color:#d69e3d; /* gold color */
+margin-bottom:10px;
+font-size:14px;
+}
+
+
+/*HEADER-Navigation bar styling*/
+
+header{
+background:#000; /* black background */
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+font-family:'Lato', sans-serif;
+}
+
+
+/* HERO SECTION-Big background image with text */
+
+.hero{
+background:url("../images/hero-background.jpg") center/cover no-repeat;
+height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.5); /* dark overlay */
+padding:40px;
+max-width:600px;
+}
+
+
+/* BUTTON-Style for all buttons */
+
+.btn{
+display:inline-block;
+background:#fff;
+color:#000;
+padding:12px 25px;
+text-decoration:none;
+margin-top:15px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#d69e3d; /* hover gold */
+color:#fff;
+}
+
+
+/* GALLERY-Image grid layout */
+
+.gallery-section{
+text-align:center;
+padding:60px 20px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:1fr;
+gap:15px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+
+/* FEATURES-Icons with text*/
+
+.features{
+background:#fff;
+text-align:center;
+padding:60px 20px;
+}
+
+.feature-grid{
+display:flex;
+flex-direction:column;
+gap:40px;
+margin-top:40px;
+}
+
+.feature img{
+width:80px;
+margin-bottom:15px;
+}
+
+
+/* CTA SECTION-Background image with overlay*/
+
+.cta{
+padding:60px 20px;
+background:
+linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+url("../images/coffee-shop.jpeg") center/cover no-repeat;
+color:#fff;
+}
+
+.cta-grid{
+display:flex;
+flex-direction:column;
+gap:40px;
+}
+
+.cta-box{
+flex:1;
+padding:120px 40px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+
+/*ABOUT SECTION-Image and text side by side*/
+
+.about{
+padding:80px 20px;
+background:#f3f0e9;
+}
+
+.about-grid{
+display:flex;
+flex-direction:column;
+gap:40px;
+align-items:center;
+}
+
+.about-image img{
+width:100%;
+display:block;
+}
+
+.about-text{
+max-width:600px;
+}
+
+.about .btn{
+background:#000;
+color:#fff;
+}
+
+.about .btn:hover{
+background:#d69e3d;
+}
+
+
+/* 
+   TESTIMONIALS-Cards with image overlay text*/
+
+.testimonials{
+background:#000; /* black section */
+color:#fff;
+text-align:center;
+padding:100px 20px;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:1fr;
+gap:30px;
+max-width:1000px;
+margin:60px auto;
+}
+
+.testimonial{
+position:relative; /* needed for overlay */
+height:320px;
+overflow:hidden;
+}
+
+.testimonial img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+/* dark overlay */
+
+.testimonial::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.6);
+z-index:1;
+}
+
+/* quote text */
+
+.testimonial p{
+position:absolute;
+bottom:60px;
+left:20px;
+right:20px;
+font-size:14px;
+z-index:2;
+}
+
+/* name text */
+
+.testimonial h4{
+position:absolute;
+bottom:25px;
+left:20px;
+color:#d69e3d;
+font-size:13px;
+z-index:2;
+}
+
+
+/* FOOTER-Bottom section of page*/
+
+footer{
+background:#000;
+border-top:1px solid #333;
+color:#fff;
+text-align:center;
+padding:30px 0;
+font-size:14px;
+}
+
+
+/* TABLET-Responsive layout*/
+
+@media (min-width:768px){
+
+h1{font-size:2.986rem;}
+h2{font-size:2.488rem;}
+h3{font-size:1.728rem;}
+
+.feature-grid{
+flex-direction:row;
+}
+
+.gallery{
+grid-template-columns:repeat(2,1fr);
+}
+
+.cta-grid{
+flex-direction:row;
+}
+
+.about-grid{
+flex-direction:row;
+}
+
+.about-image,
+.about-text{
+flex:1;
+}
+
+.testimonial-grid{
+grid-template-columns:repeat(3,1fr);
+}
+
+}
+
+
+/* DESKTOP-Larger screen layout*/
+
+@media (min-width:1100px){
+
+h1{font-size:3.815rem;}
+h2{font-size:3.052rem;}
+h3{font-size:1.953rem;}
+
+.gallery{
+grid-template-columns:2fr 1fr 1fr;
+grid-auto-rows:250px;
+}
+
+.gallery img:first-child{
+grid-row:span 2;
+}
+
+}
